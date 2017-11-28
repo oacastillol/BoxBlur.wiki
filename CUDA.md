@@ -35,7 +35,6 @@ Para reservar memoria en el dispositivo GPU, se ussa el comando:
 ```
 cudaMalloc();
 ```
-```
 
 Para copiar los datos almacenados desde la memoria a la GPU (y viceversa) se usa el comando:
 ```
@@ -45,6 +44,7 @@ cudaMemcpy()
 Para liberar la memoria del GPU usamos el comando: 
 ```
 cudaFree();
+```
 
 
 ## Ejecución del código
