@@ -35,16 +35,16 @@ Para reservar memoria en el dispositivo GPU, se ussa el comando:
 ```
 cudaMalloc();
 ```
-
-Para liberar la memoria del GPU usamos el comando: 
-```
-cudaFree();
 ```
 
 Para copiar los datos almacenados desde la memoria a la GPU (y viceversa) se usa el comando:
 ```
 cudaMemcpy()
 ```
+
+Para liberar la memoria del GPU usamos el comando: 
+```
+cudaFree();
 
 
 ## Ejecución del código
@@ -96,4 +96,4 @@ cudaFree(dataInDev);
 cudaFree(dataOutDev);
 ```
 
-Para mayor información sobre los hilos posix, puede leer el articulo: [POSIX Threads, Hilos o Hebras](http://profesores.elo.utfsm.cl/~agv/elo330/2s07/lectures/POSIX_Threads.html)
+Para mayor información sobre el uso de CUDA, puede revisar la presentación: [CUDA C/C++ Basics](http://www.nvidia.com/docs/IO/116711/sc11-cuda-c-basics.pdf)
