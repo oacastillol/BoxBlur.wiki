@@ -52,7 +52,7 @@ Para ejecutar el programa desde la terminal escribimos:
 
 
 ## Aspectos Importantes
-
+En el código [presentado](https://github.com/oacastillol/BoxBlur/tree/master/openmp) encontramos que:
 En la linea 222 creamos los hilos, mediante el comando:
 ```
 omp_set_num_threads(nThread);
