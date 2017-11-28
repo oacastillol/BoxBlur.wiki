@@ -92,7 +92,7 @@ Para ejecutar el programa desde la terminal escribimos:
 
 ## Aspectos Importantes
 
-En el código presentado, para la creación de los hilos se usa una estructura, para facilitar el paso de argumentos, y un arreglo para facilitar la creación y terminación de los mismos.
+En el código [presentado](https://github.com/oacastillol/BoxBlur/tree/master/posixThread), para la creación de los hilos se usa una estructura, para facilitar el paso de argumentos, y un arreglo para facilitar la creación y terminación de los mismos.
 
 Como vemos en la linea 229, creamos los hilos mediante el comando:
 
