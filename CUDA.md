@@ -3,6 +3,10 @@
 
 ## Instalación
 
+Para hacer uso de esta libreria incluir en la cabecera del código:
+```
+#include <pthread.h>
+```
 y asegurese que en su archivo make contenga:
 ```
 all:
