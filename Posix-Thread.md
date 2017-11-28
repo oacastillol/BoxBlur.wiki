@@ -94,8 +94,16 @@ Para ejecutar el programa desde la terminal escribimos:
 
 En el código presentado, para la creación de los hilos se usa una estructura, para facilitar el paso de argumentos, y un arreglo para facilitar la creación y terminación de los mismos.
 
-Como vemos en la linea 229, creamos los hilos mediante el comando: ```pthread_create(&threads[t],NULL,blurCalculate,(void *)&thread_data_array[t]);```, el cual se encuentra dentro de un ciclo que recorre el arreglo en el cual se alojaran.
+Como vemos en la linea 229, creamos los hilos mediante el comando:
 
-En la linea 238, terminamos los hilos mediante el comando: ```pthread_join(threads[t],NULL);```, el cual se encuentra dentro de un ciclo que facilita esta tarea.
+```pthread_create(&threads[t],NULL,blurCalculate,(void *)&thread_data_array[t]);```
+
+El cual se encuentra dentro de un ciclo que recorre el arreglo en el cual se alojaran.
+
+En la linea 238, terminamos los hilos mediante el comando:
+
+```pthread_join(threads[t],NULL);```
+
+El cual se encuentra dentro de un ciclo que facilita esta tarea.
 
 Para mayor información sobre los hilos posix, puede leer el articulo: [POSIX Threads, Hilos o Hebras](http://profesores.elo.utfsm.cl/~agv/elo330/2s07/lectures/POSIX_Threads.html)
