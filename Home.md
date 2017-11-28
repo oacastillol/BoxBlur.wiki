@@ -1,4 +1,4 @@
-# Bienvenido a la wiki de BloxBlur
+# Bienvenido a la wiki de Box Blur
 
 ***
 En esta wiki podrás encontrar información detallada sobre los aspectos más importantes de las diferentes implementaciones.
