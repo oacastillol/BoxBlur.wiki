@@ -1,5 +1,11 @@
 ## Descripción Liberia
 
+Open Multi-Processing.
+
+Es una API que se usa para paralelismo basado en hilos múltiples en entornos de memoria compartida.
+
+No garantiza una manera eficiente de uso de recursos, pero es fácil.
+
 
 ## Instalación
 
@@ -55,9 +61,9 @@ omp_set_num_threads(nThread);
 En la linea 228, ejecutamos nuestro segmento paralelizado, mediante el código:
 ```
 #pragma omp parallel
-    {
-      int tm = omp_get_thread_num();
-      blurCalculate((void *)&thread_data_array[tm]);
+{
+   int tm = omp_get_thread_num();
+   blurCalculate((void *)&thread_data_array[tm]);
 }
 ```
 
